@@ -18,7 +18,7 @@ This workflow processes paired-end Illumina reads from bacterial isolates. It pe
 `GEMSTONE_Plate_Swipes_Illumina_PE`
 
 - [Source code](https://github.com/marcoteix/gemstone-workflows/blob/main/workflows/gemstone/wf_gemstone_plate_swipes.wdl)
-- [Detailed documentation](GEMSTONE_Plate_Swipes_Illumina_PE.md)
+- [Detailed documentation](https://github.com/marcoteix/gemstone-workflows/wiki/GEMSTONE_Plate_Swipes_Illumina_PE)
 - [Dockstore](https://dockstore.org/workflows/github.com/marcoteix/gemstone-workflows/GEMSTONE_Plate_Swipes_Illumina_PE:main?tab=info)
 - [Launch in Terra](https://app.terra.bio/#import-tool/dockstore/github.com/marcoteix/gemstone-workflows/GEMSTONE_Plate_Swipes_Illumina_PE:main)
 
