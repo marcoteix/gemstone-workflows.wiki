@@ -5,7 +5,7 @@
 `GEMSTONE_Isolates_Illumina_PE`
 
 - [Source code](https://github.com/marcoteix/gemstone-workflows/blob/main/workflows/gemstone/wf_gemstone_isolates.wdl)
-- [Detailed documentation](GEMSTONE_Isolates_Illumina_PE.md)
+- [Detailed documentation](https://github.com/marcoteix/gemstone-workflows/wiki/GEMSTONE_Isolates_Illumina_PE) 
 - [Dockstore](https://dockstore.org/workflows/github.com/marcoteix/gemstone-workflows/GEMSTONE_Isolates_Illumina_PE:main?tab=info)
 - [Launch in Terra](https://app.terra.bio/#import-tool/dockstore/github.com/marcoteix/gemstone-workflows/GEMSTONE_Isolates_Illumina_PE:main)
 
