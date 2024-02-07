@@ -9,7 +9,7 @@
 - [Dockstore](https://dockstore.org/workflows/github.com/marcoteix/gemstone-workflows/GEMSTONE_Isolates_Illumina_PE:main?tab=info)
 - [Launch in Terra](https://app.terra.bio/#import-tool/dockstore/github.com/marcoteix/gemstone-workflows/GEMSTONE_Isolates_Illumina_PE:main)
 
-This workflow processes paired-end Illumina reads from bacterial isolates. It performs QA and QC, flagging low quality and contaminated samples. Performs *de novo* assembly with the *shovill*. Finds AMR, virulence, and stress genes with AMRFinderPlus, identifies and types plasmid contigs with MOB-recon, types sequences with TS-MLST, annotates them with Bakta, and infers taxonomy with GAMBIT. Optionally, it estimates taxa abundances with Kraken2 and Bracken and does strain-level identification with StrainGE.
+This workflow processes paired-end Illumina reads from bacterial isolates. It performs QA and QC, flagging low quality and contaminated samples. Performs *de novo* assembly with the *shovill* pipeline. Finds AMR, virulence, and stress genes with AMRFinderPlus, identifies and types plasmid contigs with MOB-recon, types sequences with TS-MLST, annotates them with Bakta, and infers taxonomy with GAMBIT. Optionally, it estimates taxa abundances with Kraken2 and Bracken and does strain-level identification with StrainGE.
 
 ![GEMSTONE_Isolates_Illumina_PE workflow diagram](https://github.com/marcoteix/gemstone-workflows/blob/main/docs/figures/GEMSTONE_Isolates_Illumina_PE.svg "GEMSTONE_Isolates_Illumina_PE workflow diagram")
 
